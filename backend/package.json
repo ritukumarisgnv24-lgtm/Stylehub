@@ -89,6 +89,7 @@
     "mongodb": "^5.9.2",
     "mongodb-connection-string-url": "^2.6.0",
     "mongoose": "^7.8.7",
+    "morgan": "^1.10.0",
     "mpath": "^0.9.0",
     "mquery": "^5.0.0",
     "ms": "^2.0.0",
@@ -137,8 +138,7 @@
     "validator": "^13.12.0",
     "vary": "^1.1.2",
     "webidl-conversions": "^7.0.0",
-    "whatwg-url": "^11.0.0",
-    "morgan": "^1.10.0"
+    "whatwg-url": "^11.0.0"
   },
   "scripts": {
     "start": "node server.js",
