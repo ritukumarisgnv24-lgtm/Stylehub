@@ -8,6 +8,7 @@ import orderRoutes from "./routes/orderRoutes.js";
 import path from "path";
 import { fileURLToPath } from "url";
 
+
 dotenv.config();
 
 const app = express();
@@ -49,6 +50,7 @@ app.get('/api/health', (req, res) => {
 // API routes
 app.use("/api/auth", authRoutes);
 app.use("/api/orders", orderRoutes);
+
 
 // Root route -> index.html
 app.get("/", (req, res) => {
